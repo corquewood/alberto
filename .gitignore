@@ -1,0 +1,15 @@
+#output dirs
+build/
+sysroot/
+
+#disk imgs
+*.iso
+
+#editors
+.vscode/
+*.swp
+*.swo
+
+#mine
+tempshit
+AGENDA
