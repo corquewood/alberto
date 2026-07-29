@@ -7,7 +7,7 @@ void abort(void)
 {
         #if defined(__is_libk)
                 printf("kernel: panic: abort()\n");
-                asm volatile("hlt");
+                __asm__ volatile("hlt");
         #else
                 /* TODO(cork): raise SIGABRT or sum shit (syscall) */
                 printf("abort()\n");
