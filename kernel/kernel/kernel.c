@@ -1,9 +1,9 @@
-#include <stdio.h>
-#include <kernel/tty.h>
+#include "../../libc/include/stdio.h"
+#include "../include/kernel/tty.h"
 
 
 void kernel_main(void)
 {
         terminal_init();
-        printf("Hello, kernel world\nThis is Alberto");
+        printf("hello makefiles\n");
 }
