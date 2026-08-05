@@ -1,18 +1,25 @@
-CC   ?= i686-elf-gcc
-AS   ?= i686-elf-as
-QEMU ?= qemu-system-i386
+TARGET ?= i686-elf
+ARCH   ?= i386
+KERNEL := alberto
 
 
-CFLAGS  ?= -O2 -g -ffreestanding -Wall -Wextra
+CC   ?= $(TARGET)-gcc
+AS   ?= $(TARGET)-as
+QEMU ?= qemu-system-$(ARCH)
+
+
+CFLAGS  ?= -m32 -O2 -g -ffreestanding -Wall -Wextra
 LDFLAGS ?=
 LIBS	?=
 
 
-ARCH   ?= i386
-TARGET ?= i686-elf
-KERNEL := alberto
-
-
-ARCH_DIR    := kernel/arch
+KARCH_DIR   := kernel/arch/$(ARCH)
+KERNEL_DIR  := kernel
+LIBC_DIR    := libc
 SYSROOT_DIR := sysroot
-BUILD_DIR   := build
+
+
+BUILD_DIR        := build
+BUILD_KERNEL_DIR := $(BUILD_DIR)/$(KERNEL_DIR)
+BUILD_KARCH_DIR  := $(BUILD_DIR)/$(KARCH_DIR)
+BUILD_LIBC_DIR   := $(BUILD_DIR)/$(LIBC_DIR)
