@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include "../include/stdio.h"
+#include "../include/stdlib.h"
 
 
 __attribute((__noreturn__))
