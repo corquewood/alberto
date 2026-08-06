@@ -3,9 +3,10 @@ ARCH   ?= i386
 KERNEL := alberto
 
 
-CC   ?= $(TARGET)-gcc
-AS   ?= $(TARGET)-as
-QEMU ?= qemu-system-$(ARCH)
+CC   = $(TARGET)-gcc
+AS   = $(TARGET)-as
+AR   = $(TARGET)-ar
+QEMU = qemu-system-$(ARCH)
 
 
 CFLAGS  ?= -m32 -O2 -g -ffreestanding -Wall -Wextra
