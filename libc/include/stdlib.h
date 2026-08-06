@@ -2,11 +2,11 @@
 #define _STDLIB_H
 
 
-#include <sys/cdefs.h>
+#include "sys/cdefs.h"
 
 
 __attribute((__noreturn__))
-void abort(void)
+void abort(void);
 
 
-#endif
+#endif /* _STDLIB_H */
