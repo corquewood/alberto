@@ -1,8 +1,8 @@
-#include <stdio.h>
+#include "../include/stdio.h"
 
 
 #if defined(__is_libk)
-#include <kernel/tty.h>
+#include "../../kernel/include/kernel/tty.h"
 #endif
 
 

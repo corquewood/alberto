@@ -1,8 +1,9 @@
 #include <limits.h>
 #include <stdbool.h>
 #include <stdarg.h>
-#include <string.h>
-#include <stdio.h>
+
+#include "../include/string.h"
+#include "../include/stdio.h"
 
 
 
