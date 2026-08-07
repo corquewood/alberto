@@ -34,8 +34,7 @@ stack_top:
 _start:
         movl $stack_top, %esp  /* initialize ESP so that the kernel has a valid stack before calling C code */
 
-
-        call _init  /* run CRT initialization routine */
+	call _init
         call kernel_main  /* transfer control to C (kernel_main) */
 
 
