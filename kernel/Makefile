@@ -1,11 +1,9 @@
 include ../config.mk
 
 
-LIBS += -nostdlib -lgcc
-
-
 KERNEL_OBJS := \
-arch/$(ARCH)/crti.o     \
+arch/$(ARCH)/crti.o	\
+arch/$(ARCH)/boot.o	\
 $(KERNEL_DIR)/kernel.o  \
 arch/$(ARCH)/tty.o	\
 arch/$(ARCH)/crtn.o	\
