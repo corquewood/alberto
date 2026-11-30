@@ -22,8 +22,8 @@ all: libk.a
 libk.a: $(LIBK_OBJS)
 	$(AR) rcs $@ $(LIBK_OBJS)
 
-.c.o:
-	$(CC) -MD -c $< -o $@ -std=gnu11 $(CFLAGS)
+%.o: %.c
+	$(CC) -MD -c $< -o $@ -std=gnu11 -isystem $(LIBC_DIR)/include $(CFLAGS) 
 
 clean:
 	rm -f libk.a

@@ -6,7 +6,7 @@
 .set CHECKSUM, -(MAGIC + FLAGS)
 
 
-/* multiboot header that marks the kernel as multiboot-compliant  */
+
 .section .multiboot
 .align 4
 .long MAGIC
@@ -15,10 +15,6 @@
 
 
 
-/* 
-reserve 16KB for the kernel's initial stack, 16-byte aligned
-to comply within the system V ABI standard 
-*/
 .section .bss
 .align 16
 stack_bottom:
@@ -32,16 +28,11 @@ stack_top:
 .global _start
 .type _start, @function
 _start:
-        movl $stack_top, %esp  /* initialize ESP so that the kernel has a valid stack before calling C code */
-
+        movl $stack_top, %esp
 	call _init
-        call kernel_main  /* transfer control to C (kernel_main) */
+        call kernel_main
 
 
-        /*
-        if kernel_main returns, disable interrupts (cli), 
-        and halt the processor forever.
-        */
         cli
 1:      hlt
         jmp 1b
