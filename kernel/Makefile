@@ -15,10 +15,10 @@ arch/$(ARCH)/crtn.o	\
 
 all: $(KERNEL_OBJS)
 
-.c.o:
-	$(CC) -MD -c $< -o $@ -std=gnu11 $(CFLAGS)
+%.o: %.c
+	$(CC) -MD -c $< -o $@ -std=gnu11 $(CFLAGS) -isystem include -isystem ../$(LIBC_DIR)/include
 
-.s.o:
+%.o: %.s
 	$(CC) -MD -c $< -o $@ $(CFLAGS)
 
 clean:

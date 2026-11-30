@@ -27,7 +27,6 @@ BUILD_KARCH_DIR  := $(BUILD_DIR)/$(KARCH_DIR)
 BUILD_LIBC_DIR   := $(BUILD_DIR)/$(LIBC_DIR)
 
 
-# you added boot.o
 ROOT_KERNEL_OBJS := \
 $(KERNEL_DIR)/arch/$(ARCH)/crti.o	\
 $(KERNEL_DIR)/arch/$(ARCH)/boot.o	\
