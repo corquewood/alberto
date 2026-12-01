@@ -2,11 +2,13 @@ include ../config.mk
 
 
 KERNEL_OBJS := \
-arch/$(ARCH)/crti.o	\
-arch/$(ARCH)/boot.o	\
-$(KERNEL_DIR)/kernel.o  \
-arch/$(ARCH)/tty.o	\
-arch/$(ARCH)/crtn.o	\
+arch/$(ARCH)/crti.o	 \
+arch/$(ARCH)/boot.o	 \
+$(KERNEL_DIR)/kernel.o   \
+arch/$(ARCH)/gdt.o	 \
+arch/$(ARCH)/gdt_flush.o \
+arch/$(ARCH)/tty.o	 \
+arch/$(ARCH)/crtn.o 	 \
 
 
 .PHONY: clean

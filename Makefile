@@ -7,6 +7,8 @@ KERNEL_OBJS := \
 $(KERNEL_DIR)/arch/$(ARCH)/crti.o	\
 $(KERNEL_DIR)/arch/$(ARCH)/boot.o	\
 $(KERNEL_DIR)/$(KERNEL_DIR)/kernel.o 	\
+$(KERNEL_DIR)/arch/$(ARCH)/gdt.o	\
+$(KERNEL_DIR)/arch/$(ARCH)/gdt_flush.o   \
 $(KERNEL_DIR)/arch/$(ARCH)/tty.o	\
 $(KERNEL_DIR)/arch/$(ARCH)/crtn.o	\
 
