@@ -2,8 +2,8 @@
 #include <stddef.h>
 #include <stdbool.h>
 
-#include "../../../libc/include/string.h"
-#include "../../include/kernel/tty.h"
+#include <string.h>
+#include <kernel/tty.h>
 #include "vga.h"
 
 
